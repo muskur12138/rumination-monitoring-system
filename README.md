@@ -1,12 +1,21 @@
-# 牛反刍行为监测系统（代码节选）
+# Rumination Monitoring System
 
-本仓库对应论文 *Development of an automatic monitoring system for cattle rumination behavior based on solid conduction and deep learning*。
+Code and annotated dataset for the manuscript:
 
-## 项目结构
+**A solid-conduction acoustic device for chewing-event localization and rumination-cycle quantification with YOLOv11 in cattle** (Computers and Electronics in Agriculture)
 
-- `pipeline/` — 反刍行为监测流水线（音频读取、梅尔频谱生成示例）
-- `mobile-app/` — 手机监控 APP（GI-Monitor，工程结构与界面骨架）
+## Contents
 
-## 说明
+- `pipeline/` — Desktop pipeline (Python + PyQt5): signal processing, neural-network denoising, YOLOv11 chewing-event detection, and rumination-cycle statistics.
+- `app/` — Mobile monitoring app (Kotlin + Jetpack Compose): BLE connection to the GI-MONITOR recording device.
+- `data/` — Annotated Mel-spectrogram dataset (420 images + 420 YOLO labels, 3,632 chewing-event boxes) from 70 recordings of three age groups.
 
-完整代码暂未公开。项目仍处于持续开发阶段、代码尚未定型，为避免误导使用者，这里仅提供代码节选。如需完整代码，可联系通讯作者。
+## Notes
+
+- The device firmware (ESP32-S3) is not included in this repository.
+- Raw 60-s audio recordings are available from the corresponding author upon reasonable request.
+- Trained model weights (.pt) are not included.
+
+## Citation
+
+If you use this code or dataset, please cite the associated manuscript.

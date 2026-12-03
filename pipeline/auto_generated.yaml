@@ -1,0 +1,5 @@
+names:
+  0: 咀嚼
+nc: 1
+train: E:\AAAyanjiusheng\claude-daima-zhuanxie-qu\claude_LiuShuiXian\voice of JuJue_TiChun\GeLiCeShi\train\images
+val: E:\AAAyanjiusheng\claude-daima-zhuanxie-qu\claude_LiuShuiXian\voice of JuJue_TiChun\GeLiCeShi\val\images
